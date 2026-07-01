@@ -1,0 +1,7 @@
+{
+  "/admin/redirect/page": "app/admin/redirect/page.js",
+  "/[slug]/page": "app/[slug]/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/api/redirects/route": "app/api/redirects/route.js",
+  "/api/redirects/default/route": "app/api/redirects/default/route.js"
+}

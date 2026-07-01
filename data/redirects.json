@@ -1,0 +1,28 @@
+{
+  "redirects": [
+    {
+      "slug": "demo",
+      "targetUrl": "https://google.com",
+      "delay": 5,
+      "instant": false,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "slug": "sdsd",
+      "targetUrl": "https://www.youtube.com/",
+      "delay": 5,
+      "instant": false,
+      "createdAt": "2026-05-24T11:37:54.903Z"
+    },
+    {
+      "slug": "dsss",
+      "targetUrl": "https://www.youtube.com/",
+      "delay": 0,
+      "instant": true,
+      "createdAt": "2026-05-24T11:38:26.755Z"
+    }
+  ],
+  "defaultUrl": "https://www.google.com/search?q=logo+meta&oq=logo+&gs_lcrp=EgZjaHJvbWUqDggAEEUYJxg7GIAEGIoFMg4IABBFGCcYOxiABBiKBTIGCAEQRRg5MgcIAhAAGIAEMgcIAxAAGIAEMg0IBBAAGIMBGLEDGIAEMgYIBRBFGDwyBggGEEUYPDIGCAcQRRg80gEIMjE4NWowajSoAgCwAgE&sourceid=chrome&ie=UTF-8",
+  "defaultDelay": 5,
+  "defaultInstant": true
+}
